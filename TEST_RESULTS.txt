@@ -1,0 +1,10 @@
+QuickKart verification
+Python 3.14.6 / Django 6.1.3 / SQLite
+Database migrations applied successfully.
+Demo seed: 25 products, 34 product image records, 10 categories.
+Django system check: no issues.
+Django automated tests: 13 passed.
+Chrome browser checks: 42/42 homepage rendered images loaded;
+carousel next, product search, cart add, mobile width and no JavaScript errors.
+Online payment confirmations tested with mocked gateway responses only.
+PostgreSQL and real payment provider transactions have not been tested.

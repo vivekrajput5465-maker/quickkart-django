@@ -1,0 +1,240 @@
+[
+  {
+    "id": 16,
+    "title": "Apple",
+    "url": "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp",
+    "file": "catalogue/16-1.webp",
+    "ok": true
+  },
+  {
+    "id": 21,
+    "title": "Cucumber",
+    "url": "https://cdn.dummyjson.com/product-images/groceries/cucumber/1.webp",
+    "file": "catalogue/21-1.webp",
+    "ok": true
+  },
+  {
+    "id": 4,
+    "title": "Red Lipstick",
+    "url": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp",
+    "file": "catalogue/4-1.webp",
+    "ok": true
+  },
+  {
+    "id": 20,
+    "title": "Cooking Oil",
+    "url": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp",
+    "file": "catalogue/20-1.webp",
+    "ok": true
+  },
+  {
+    "id": 18,
+    "title": "Cat Food",
+    "url": "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp",
+    "file": "catalogue/18-1.webp",
+    "ok": true
+  },
+  {
+    "id": 22,
+    "title": "Dog Food",
+    "url": "https://cdn.dummyjson.com/product-images/groceries/dog-food/1.webp",
+    "file": "catalogue/22-1.webp",
+    "ok": true
+  },
+  {
+    "id": 34,
+    "title": "Nescafe Coffee",
+    "url": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp",
+    "file": "catalogue/34-1.webp",
+    "ok": true
+  },
+  {
+    "id": 35,
+    "title": "Potatoes",
+    "url": "https://cdn.dummyjson.com/product-images/groceries/potatoes/1.webp",
+    "file": "catalogue/35-1.webp",
+    "ok": true
+  },
+  {
+    "id": 48,
+    "title": "Bamboo Spatula",
+    "url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp",
+    "file": "catalogue/48-1.webp",
+    "ok": true
+  },
+  {
+    "id": 78,
+    "title": "Apple MacBook Pro 14 Inch Space Grey",
+    "url": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+    "file": "catalogue/78-1.webp",
+    "ok": true
+  },
+  {
+    "id": 38,
+    "title": "Rice",
+    "url": "https://cdn.dummyjson.com/product-images/groceries/rice/1.webp",
+    "file": "catalogue/38-1.webp",
+    "ok": true
+  },
+  {
+    "id": 71,
+    "title": "Silver Pot With Glass Cap",
+    "url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp",
+    "file": "catalogue/71-1.webp",
+    "ok": true
+  },
+  {
+    "id": 41,
+    "title": "Tissue Paper Box",
+    "url": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/1.webp",
+    "file": "catalogue/41-1.webp",
+    "ok": true
+  },
+  {
+    "id": 41,
+    "title": "Tissue Paper Box",
+    "url": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/2.webp",
+    "file": "catalogue/41-2.webp",
+    "ok": true
+  },
+  {
+    "id": 40,
+    "title": "Strawberry",
+    "url": "https://cdn.dummyjson.com/product-images/groceries/strawberry/1.webp",
+    "file": "catalogue/40-1.webp",
+    "ok": true
+  },
+  {
+    "id": 65,
+    "title": "Lunch Box",
+    "url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/1.webp",
+    "file": "catalogue/65-1.webp",
+    "ok": true
+  },
+  {
+    "id": 102,
+    "title": "Apple Airpower Wireless Charger",
+    "url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp",
+    "file": "catalogue/102-1.webp",
+    "ok": true
+  },
+  {
+    "id": 100,
+    "title": "Apple Airpods",
+    "url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
+    "file": "catalogue/100-1.webp",
+    "ok": true
+  },
+  {
+    "id": 84,
+    "title": "Gigabyte Aorus Men Tshirt",
+    "url": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/2.webp",
+    "file": "catalogue/84-2.webp",
+    "ok": true
+  },
+  {
+    "id": 78,
+    "title": "Apple MacBook Pro 14 Inch Space Grey",
+    "url": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
+    "file": "catalogue/78-2.webp",
+    "ok": true
+  },
+  {
+    "id": 100,
+    "title": "Apple Airpods",
+    "url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/2.webp",
+    "file": "catalogue/100-2.webp",
+    "ok": true
+  },
+  {
+    "id": 83,
+    "title": "Blue & Black Check Shirt",
+    "url": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp",
+    "file": "catalogue/83-1.webp",
+    "ok": true
+  },
+  {
+    "id": 83,
+    "title": "Blue & Black Check Shirt",
+    "url": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/2.webp",
+    "file": "catalogue/83-2.webp",
+    "ok": true
+  },
+  {
+    "id": 84,
+    "title": "Gigabyte Aorus Men Tshirt",
+    "url": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
+    "file": "catalogue/84-1.webp",
+    "ok": true
+  },
+  {
+    "id": 128,
+    "title": "Realme C35",
+    "url": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/2.webp",
+    "file": "catalogue/128-2.webp",
+    "ok": true
+  },
+  {
+    "id": 119,
+    "title": "Olay Ultra Moisture Shea Butter Body Wash",
+    "url": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
+    "file": "catalogue/119-1.webp",
+    "ok": true
+  },
+  {
+    "id": 128,
+    "title": "Realme C35",
+    "url": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
+    "file": "catalogue/128-1.webp",
+    "ok": true
+  },
+  {
+    "id": 133,
+    "title": "Samsung Galaxy S10",
+    "url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
+    "file": "catalogue/133-1.webp",
+    "ok": true
+  },
+  {
+    "id": 118,
+    "title": "Attitude Super Leaves Hand Soap",
+    "url": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp",
+    "file": "catalogue/118-1.webp",
+    "ok": true
+  },
+  {
+    "id": 118,
+    "title": "Attitude Super Leaves Hand Soap",
+    "url": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/2.webp",
+    "file": "catalogue/118-2.webp",
+    "ok": true
+  },
+  {
+    "id": 133,
+    "title": "Samsung Galaxy S10",
+    "url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/2.webp",
+    "file": "catalogue/133-2.webp",
+    "ok": true
+  },
+  {
+    "id": 119,
+    "title": "Olay Ultra Moisture Shea Butter Body Wash",
+    "url": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/2.webp",
+    "file": "catalogue/119-2.webp",
+    "ok": true
+  },
+  {
+    "id": 143,
+    "title": "Cricket Bat",
+    "url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/1.webp",
+    "file": "catalogue/143-1.webp",
+    "ok": true
+  },
+  {
+    "id": 147,
+    "title": "Football",
+    "url": "https://cdn.dummyjson.com/product-images/sports-accessories/football/1.webp",
+    "file": "catalogue/147-1.webp",
+    "ok": true
+  }
+]
